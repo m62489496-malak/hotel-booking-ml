@@ -1,0 +1,83 @@
+{
+  "linear": {
+    "train_r2": 0.6303500094465828,
+    "test_r2": 0.6232660276937748,
+    "rmse": 30.772842361224182,
+    "mae": 22.3450267147923
+  },
+  "logistic": {
+    "threshold": 0.35,
+    "accuracy": 0.7903715821453611,
+    "precision": 0.6012712592338086,
+    "recall": 0.7342143906020558,
+    "f1": 0.6611258027956177,
+    "roc_auc": 0.8648372741288288,
+    "baseline": 0.7214886655760692
+  },
+  "kmeans": {
+    "k": 5,
+    "silhouette": 0.2072341136819447,
+    "profile": [
+      {
+        "cluster": 0,
+        "bookings": 38732,
+        "avg_lead_time": 120.06,
+        "avg_adr": 92.5,
+        "avg_nights": 4.52,
+        "avg_guests": 1.92,
+        "avg_requests": 0.63,
+        "cancel_rate": 0.36,
+        "share_pct": 45.3,
+        "cluster_name": "Early Planners"
+      },
+      {
+        "cluster": 1,
+        "bookings": 6969,
+        "avg_lead_time": 53.57,
+        "avg_adr": 113.15,
+        "avg_nights": 3.15,
+        "avg_guests": 2.09,
+        "avg_requests": 0.82,
+        "cancel_rate": 0.0,
+        "share_pct": 8.1,
+        "cluster_name": "Resort Drivers"
+      },
+      {
+        "cluster": 2,
+        "bookings": 15296,
+        "avg_lead_time": 82.41,
+        "avg_adr": 172.02,
+        "avg_nights": 3.88,
+        "avg_guests": 2.9,
+        "avg_requests": 1.12,
+        "cancel_rate": 0.39,
+        "share_pct": 17.9,
+        "cluster_name": "Premium Groups"
+      },
+      {
+        "cluster": 3,
+        "bookings": 4144,
+        "avg_lead_time": 109.73,
+        "avg_adr": 109.11,
+        "avg_nights": 4.28,
+        "avg_guests": 2.01,
+        "avg_requests": 0.77,
+        "cancel_rate": 0.22,
+        "share_pct": 4.8,
+        "cluster_name": "Frequent Modifiers"
+      },
+      {
+        "cluster": 4,
+        "bookings": 20439,
+        "avg_lead_time": 8.29,
+        "avg_adr": 89.6,
+        "avg_nights": 1.96,
+        "avg_guests": 1.59,
+        "avg_requests": 0.47,
+        "cancel_rate": 0.16,
+        "share_pct": 23.9,
+        "cluster_name": "Last-Minute Stays"
+      }
+    ]
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "options": {
+    "hotel": [
+      "City Hotel",
+      "Resort Hotel"
+    ],
+    "meal": [
+      "BB",
+      "FB",
+      "HB",
+      "SC"
+    ],
+    "country": [
+      "BEL",
+      "BRA",
+      "DEU",
+      "ESP",
+      "FRA",
+      "GBR",
+      "IRL",
+      "ITA",
+      "NLD",
+      "Other",
+      "PRT"
+    ],
+    "market_segment": [
+      "Aviation",
+      "Complementary",
+      "Corporate",
+      "Direct",
+      "Groups",
+      "Offline TA/TO",
+      "Online TA"
+    ],
+    "distribution_channel": [
+      "Corporate",
+      "Direct",
+      "GDS",
+      "TA/TO"
+    ],
+    "reserved_room_type": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "L"
+    ],
+    "deposit_type": [
+      "No Deposit",
+      "Non Refund"
+    ],
+    "agent": [
+      "0",
+      "1",
+      "14",
+      "240",
+      "241",
+      "250",
+      "28",
+      "7",
+      "8",
+      "9",
+      "Other"
+    ],
+    "customer_type": [
+      "Contract",
+      "Group",
+      "Transient",
+      "Transient-Party"
+    ],
+    "arrival_month_num": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  "ranges": {
+    "lead_time": [
+      0,
+      709
+    ],
+    "stays_in_weekend_nights": [
+      0,
+      19
+    ],
+    "stays_in_week_nights": [
+      0,
+      50
+    ],
+    "adults": [
+      0,
+      4
+    ],
+    "children": [
+      0,
+      10
+    ],
+    "babies": [
+      0,
+      10
+    ],
+    "previous_cancellations": [
+      0,
+      26
+    ],
+    "previous_bookings_not_canceled": [
+      0,
+      72
+    ],
+    "booking_changes": [
+      0,
+      18
+    ],
+    "days_in_waiting_list": [
+      0,
+      391
+    ],
+    "required_car_parking_spaces": [
+      0,
+      8
+    ],
+    "total_of_special_requests": [
+      0,
+      5
+    ]
+  }
+}
